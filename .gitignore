@@ -1,0 +1,36 @@
+# Ignore environment variable files
+backend/.env
+frontend/.env
+
+# Node.js dependencies
+frontend/node_modules/
+
+# Go build artifacts
+backend/bin/
+backend/vendor/
+
+# Go module files (should be committed, so not ignoring go.mod/go.sum)
+# But ignoring any local build or cache directories if present
+backend/*.exe
+backend/*.exe~
+backend/*.dll
+backend/*.so
+backend/*.dylib
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+
+# VSCode settings folder
+.vscode/
+
+# npm debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Optional: coverage reports
+coverage/
+backend/.env
